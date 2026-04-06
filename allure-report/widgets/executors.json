@@ -1,1 +1,1 @@
-[{"name":"Jenkins","type":"jenkins","url":"http://localhost:9090/","buildOrder":1,"buildName":"MajorProject #1","buildUrl":"http://localhost:9090/job/MajorProject/1/","reportName":"AllureReport","reportUrl":"http://localhost:9090/job/MajorProject/1/allure"}]
+[{"name":"Jenkins","type":"jenkins","url":"http://localhost:9090/","buildOrder":4,"buildName":"ZigWheel Project #4","buildUrl":"http://localhost:9090/job/ZigWheel%20Project/4/","reportName":"AllureReport","reportUrl":"http://localhost:9090/job/ZigWheel%20Project/4/allure"}]
